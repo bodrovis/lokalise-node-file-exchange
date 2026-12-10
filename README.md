@@ -6,7 +6,7 @@
 [![NPM Downloads][npm-downloads-image]][npm-downloads-url]
 [![Maintainability][maintainability-image]][maintainability-url]
 
-This package enables you to easily exchange translation files between your JavaScript/TypeScript project and [Lokalise TMS](https://lokalise.com).
+This community-maintained package enables you to easily exchange translation files between your JavaScript/TypeScript project and [Lokalise TMS](https://lokalise.com).
 
 ## Prerequisites
 
