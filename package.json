@@ -36,7 +36,7 @@
 		"access": "public"
 	},
 	"dependencies": {
-		"@lokalise/node-api": "^17.0.1",
+		"@lokalise/node-api": "^18.0.0",
 		"kliedz": "^3.0.0",
 		"yauzl": "^3.4.0"
 	},
