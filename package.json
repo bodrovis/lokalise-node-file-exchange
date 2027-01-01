@@ -1,6 +1,6 @@
 {
 	"name": "lokalise-file-exchange",
-	"version": "6.0.2",
+	"version": "6.0.3",
 	"description": "Exchange translation files with Lokalise TMS",
 	"license": "BSD-3-Clause",
 	"repository": {

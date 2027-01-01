@@ -25,8 +25,7 @@ interface ResolvedPollingParams {
 }
 
 type UploadOutcome =
-	| { ok: true; process: QueuedProcess }
-	| { ok: false; error: FileUploadError };
+	{ ok: true; process: QueuedProcess } | { ok: false; error: FileUploadError };
 
 /**
  * Handles uploading translation files to Lokalise.

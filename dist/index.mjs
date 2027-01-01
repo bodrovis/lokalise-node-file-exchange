@@ -45,7 +45,7 @@ var LokaliseError = class extends Error {
 };
 
 // lib/downloaders/bundle-downloader.ts
-const MAX_TIMEOUT_MS$1 = 2147483647;
+const MAX_TIMEOUT_MS$1 = 0x7fffffff;
 /**
 * Validates the bundle download timeout.
 * Zero disables the timeout.
@@ -145,8 +145,8 @@ function parseBundleUrl(value) {
 
 // lib/extractors/zip-extractor.ts
 const MAX_ENTRIES = 1e4;
-const MAX_ENTRY_BYTES = 104857600;
-const MAX_TOTAL_BYTES = 1073741824;
+const MAX_ENTRY_BYTES = 0x6400000;
+const MAX_TOTAL_BYTES = 0x40000000;
 /**
 * Extracts a ZIP archive into the specified directory.
 *
@@ -330,7 +330,7 @@ function isFinishedStatus(status) {
 
 // lib/processes/poll-lokalise-processes.ts
 const FAST_FOLLOW_DELAY_MS = 200;
-const MAX_TIMER_DELAY_MS = 2147483647;
+const MAX_TIMER_DELAY_MS = 0x7fffffff;
 /**
 * Polls Lokalise processes until they reach terminal states
 * or the polling time budget expires.
@@ -464,7 +464,7 @@ function validatePollingParams({ initialWaitTime, maxWaitTime, concurrency = 6 }
 }
 
 // lib/utils/retry.ts
-const MAX_TIMEOUT_MS = 2147483647;
+const MAX_TIMEOUT_MS = 0x7fffffff;
 const MAX_ALLOWED_RETRIES = 10;
 /**
 * Validates retry configuration.

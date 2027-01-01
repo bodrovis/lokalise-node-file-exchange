@@ -1,9 +1,13 @@
 # Changelog
 
+## 6.0.3 (01-Jan-2027)
+
+- Use Lokalise SDK 18
+
 ## 6.0.2 (30-Oct-2026)
 
-* Use Lokalise SDK 17
-* Bump yauzl dependency version to 3.4.0
+- Use Lokalise SDK 17
+- Bump yauzl dependency version to 3.4.0
 
 ## 6.0.1 (15-Oct-2026)
 
